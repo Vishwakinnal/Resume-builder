@@ -1,0 +1,25 @@
+Alex Chen
+San Francisco, CA | alex.chen@email.com | github.com/alexchen | linkedin.com/in/alexchen
+
+PROFESSIONAL SUMMARY
+Results-driven Software Engineer with 3+ years of experience specializing in building responsive frontend applications and robust full-stack features using React, TypeScript, and Node.js. Passionate about writing clean, maintainable code, optimizing performance, and collaborating in agile teams.
+
+SKILLS
+- Languages: TypeScript, JavaScript, HTML5, CSS3, SQL
+- Libraries & Frameworks: React, Next.js, Node.js, Express, Tailwind CSS
+- Tools & Databases: PostgreSQL, Git, Webpack, Docker, Jest
+
+EXPERIENCE
+Tech Corp | Software Engineer | 2023 - Present
+- Led the migration of a legacy dashboard to React, resulting in a 30% speedup in page load times and improving the UX for 500+ daily internal users.
+- Designed and built reusable React UI components using TypeScript, reducing frontend development duplicate work by 20%.
+- Optimized PostgreSQL database queries and API routing, achieving a 25% reduction in API response times.
+- Actively participated in peer code reviews, frontend architecture discussions, and weekly sprints.
+
+Web Solutions | Junior Web Developer | 2021 - 2023
+- Built and styled responsive landing pages and web portals using HTML, CSS, and vanilla JavaScript.
+- Assisted in integrating third-party REST APIs into a Node.js/Express backend server.
+- Handled git version control, bug fixes, and feature deployments for clients.
+
+EDUCATION
+State University | Bachelor of Science in Computer Science | Graduated 2021

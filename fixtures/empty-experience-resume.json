@@ -1,0 +1,22 @@
+{
+  "contact": {},
+  "summary": "Recent graduate seeking entry-level roles.",
+  "skills": ["Python", "SQL"],
+  "experience": [],
+  "projects": [
+    {
+      "name": "Capstone API",
+      "description": "REST API for campus events",
+      "bullets": ["Implemented auth with JWT"],
+      "technologies": ["Python", "FastAPI"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. Computer Science",
+      "bullets": []
+    }
+  ],
+  "certifications": []
+}

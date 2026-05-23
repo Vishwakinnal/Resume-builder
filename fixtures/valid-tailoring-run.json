@@ -1,0 +1,71 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "createdAt": "2026-05-22T12:00:00.000Z",
+  "status": "analyzed",
+  "resume": {
+    "contact": {
+      "name": "Alex Chen",
+      "email": "alex@example.com"
+    },
+    "summary": "Software engineer with 3 years building web applications.",
+    "skills": ["TypeScript", "React", "Node.js", "PostgreSQL"],
+    "experience": [
+      {
+        "company": "Tech Corp",
+        "title": "Software Engineer",
+        "startDate": "2022",
+        "endDate": "Present",
+        "bullets": [
+          "Built React dashboards used by 500+ internal users",
+          "Improved API response times by 25% through query optimization"
+        ]
+      }
+    ],
+    "projects": [],
+    "education": [
+      {
+        "institution": "State University",
+        "degree": "B.S. Computer Science",
+        "bullets": []
+      }
+    ],
+    "certifications": []
+  },
+  "jobDescription": {
+    "jobTitle": "Full Stack Engineer",
+    "company": "Acme Inc",
+    "requiredSkills": ["TypeScript", "React", "Node.js"],
+    "preferredSkills": ["AWS", "PostgreSQL"],
+    "responsibilities": ["Design and ship full-stack features", "Collaborate with product"],
+    "qualifications": ["3+ years experience"],
+    "tools": ["Git", "CI/CD"],
+    "keywords": ["full stack", "typescript"],
+    "seniorityLevel": "mid",
+    "domainSignals": ["SaaS"]
+  },
+  "originalMatchScore": {
+    "overallScore": 62,
+    "skillCoverageScore": 70,
+    "responsibilityAlignmentScore": 55,
+    "keywordScore": 60,
+    "seniorityScore": 65,
+    "criticalMissingRequirements": ["AWS"],
+    "explanation": "Strong overlap on core stack; cloud experience not evidenced."
+  },
+  "gapAnalysis": {
+    "gaps": [
+      {
+        "name": "AWS",
+        "importance": "medium",
+        "jdEvidence": "Preferred: experience with AWS",
+        "resumeEvidence": "Not mentioned",
+        "suggestedAction": "Add only if you have used AWS in projects or work",
+        "canSafelyAdd": false
+      }
+    ]
+  },
+  "metadata": {
+    "llmModel": "",
+    "promptVersions": {}
+  }
+}

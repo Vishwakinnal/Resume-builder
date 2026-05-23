@@ -1,0 +1,22 @@
+Senior Software Engineer (Frontend) — Acme Inc
+Location: San Francisco, CA (Hybrid)
+
+Acme Inc is looking for a Senior Software Engineer to lead the design and development of our next-generation web applications. You will be responsible for defining frontend architecture, designing high-quality React dashboards, and collaborating closely with product managers and UX designers.
+
+Required Skills:
+- TypeScript, React, Next.js, Tailwind CSS
+- REST APIs, GraphQL
+- Webpack, Bundling, performance optimization
+- 4+ years of professional software engineering experience
+
+Preferred Skills:
+- Experience with AWS (Amazon Web Services)
+- CI/CD pipelines (GitHub Actions)
+- PostgreSQL or SQL databases
+- Experience mentoring junior developers
+
+Responsibilities:
+- Architect and develop scalable, high-performance web applications using React and Next.js.
+- Work closely with designers and product managers to translate specs into responsive UI.
+- Establish best practices for testing, code quality, and performance monitoring.
+- Participate in on-call rotations and collaborate on backend API contracts.
