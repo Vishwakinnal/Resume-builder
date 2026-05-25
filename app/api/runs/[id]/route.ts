@@ -9,6 +9,7 @@ import { scoreResumeAgainstJd } from "@/lib/scoring";
 import type { TailoringRun } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 type RouteContext = { params: Promise<{ id: string }> };
 

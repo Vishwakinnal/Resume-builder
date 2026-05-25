@@ -4,6 +4,8 @@ import { handleApiError, jsonOk } from "@/lib/api-handler";
 import { apiError } from "@/lib/api-errors";
 import { isRateLimited } from "@/lib/rate-limit";
 
+export const maxDuration = 60;
+
 function getClientIp(request: Request): string {
   const xForwardedFor = request.headers.get("x-forwarded-for");
   if (xForwardedFor) {

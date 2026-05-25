@@ -4,6 +4,7 @@ import { apiError } from "@/lib/api-errors";
 import { isRateLimited } from "@/lib/rate-limit";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 type RouteContext = { params: Promise<{ id: string }> };
 
